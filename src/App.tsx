@@ -156,7 +156,7 @@ export function App() {
       <div className="px-4 py-6 flex flex-col gap-5">
         <div>
           <div className="flex items-center gap-3">
-            <img src="/logo.jpg" alt="Комната" className="w-10 h-10 rounded-xl object-cover" />
+            <img src="/logo.png" alt="Комната" className="w-10 h-10 rounded-xl object-cover" />
             <h1 className="text-2xl font-bold tracking-wide uppercase">Комната</h1>
           </div>
           <p className="text-sm text-gray-500 mt-1">Редизайн интерьера с помощью ИИ</p>
